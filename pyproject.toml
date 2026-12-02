@@ -100,6 +100,8 @@ ignore = [
   "CONTRIBUTING.md",
   "Justfile",
   ".cookiecutter.yaml",
+  "*docs/**",
+  "*tests/**",
 ]
 
 [tool.mypy]
