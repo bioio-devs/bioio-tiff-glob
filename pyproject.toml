@@ -70,7 +70,7 @@ zip-safe = false
 include-package-data = true
 
 [tool.setuptools.packages.find]
-exclude = ["*docs/*", "*tests/*"]
+exclude = ["docs*", "tests*", "*.tests", "*.tests.*"]
 
 [tool.setuptools.package-data]
 "*" = ["*.yaml", "py.typed"]
@@ -100,6 +100,8 @@ ignore = [
   "CONTRIBUTING.md",
   "Justfile",
   ".cookiecutter.yaml",
+  "*docs/**",
+  "*tests/**",
 ]
 
 [tool.mypy]
